@@ -1,1 +1,2 @@
-https://smart-editor-beta.vercel.app/dashboard
+Planned GitHub Pages URL (not deployed by this change): https://aishw-m.github.io/Smart_Editor/
+Previous deployment: https://smart-editor-beta.vercel.app/dashboard

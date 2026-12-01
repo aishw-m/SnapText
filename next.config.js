@@ -1,9 +1,8 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+module.exports = {
   reactStrictMode: true,
-  experimental: {
-    serverComponentsExternalPackages: ["mammoth"],
-  },
+  output: "export",
+  basePath: process.env.GITHUB_PAGES === "true" ? "/Smart_Editor" : "",
+  trailingSlash: true,
+  images: { unoptimized: true },
 };
-
-module.exports = nextConfig;

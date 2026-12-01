@@ -1,3 +1,5 @@
+> Historical notes from the previous server-based version. For the current GitHub Pages application, see README.md and DEPLOYMENT_GUIDE.md.
+
 # AI Workflow
 
 A candid account of how I used AI to build this take-home, what I delegated and what I owned, and the things I verified by hand rather than trusted the model on.

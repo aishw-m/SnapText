@@ -1,3 +1,5 @@
+> Historical notes from the previous server-based version. For the current GitHub Pages application, see README.md and DEPLOYMENT_GUIDE.md.
+
 # Submission Index
 
 Everything included in this submission, where to find it, and what state it's in.

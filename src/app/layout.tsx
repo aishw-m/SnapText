@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Collab Docs",
-  description: "A lightweight collaborative document editor",
+  title: "SnapText",
+  description: "A browser-based document editor. No login required.",
 };
 
 export default function RootLayout({
